@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Store - Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="book.html">Book Details</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>Welcome to the Book Store</h1>
+            <p>Discover your next favorite book from our wide selection!</p>
+            <a href="shop.html" class="btn">Shop Now</a>
+        </section>
+        <section class="featured-books">
+            <h2>Featured Books</h2>
+            <div class="book-grid">
+                <div class="book-card" onclick="showBookDetails('Book Title 1')">
+                    <img src="https://via.placeholder.com/150" alt="Book 1">
+                    <h3>Book Title 1</h3>
+                    <p>Author 1</p>
+                </div>
+                <div class="book-card" onclick="showBookDetails('Book Title 2')">
+                    <img src="https://via.placeholder.com/150" alt="Book 2">
+                    <h3>Book Title 2</h3>
+                    <p>Author 2</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Book Store</p>
+    </footer>
+</body>
+</html>
